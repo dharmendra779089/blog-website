@@ -1,0 +1,42 @@
+<!-- HTML5 Document Type declaration -->
+<!DOCTYPE html>
+<!-- Define language context as English -->
+<html lang="en">
+<head>
+    <!-- Specify character encoding as UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Set page browser tab title -->
+    <title>Title</title>
+    <!-- Link to static CSS file dynamically using Flask url_for helper -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+<!-- Main container wrapper for page layout styling -->
+<div class="wrapper">
+    <!-- Header/top styling container -->
+    <div class="top">
+        <!-- Center-aligned site title -->
+        <div class="title"><h1>My Blog</h1></div>
+    </div>
+    <!-- Main content container -->
+    <div class="content">
+        <!-- Main container card for the single blog post details -->
+        <div class="card">
+            <!-- Output the specific post's main title -->
+            <h1> {{ post.title }}</h1>
+            <!-- Output the specific post's subtitle -->
+            <h2> {{ post.subtitle }}</h2>
+            <!-- Output the main text body of the blog post -->
+            <p> {{ post.body }}</p>
+            <!-- Navigation back button to redirect users to the index page -->
+            <a href="{{ url_for('get_all_posts') }}" class="back-link">Back to Home</a>
+        </div>
+    </div>
+</div>
+</body>
+<!-- Fixed position bottom footer block -->
+<footer>
+    <!-- Footer credits text -->
+    <p>Made with ♥️ in London.</p>
+</footer>
+</html>

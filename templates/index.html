@@ -1,0 +1,49 @@
+<!-- HTML5 Document Type declaration -->
+<!DOCTYPE html>
+<!-- Define language context as English -->
+<html lang="en">
+<head>
+    <!-- Specify character encoding as UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Set page browser tab title -->
+    <title>Title</title>
+    <!-- Import Google Font Raleway for consistent modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Raleway" rel="stylesheet">
+    <!-- Link to static CSS file dynamically using Flask url_for helper -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+<!-- Main container wrapper for page layout styling -->
+<div class="wrapper">
+    <!-- Header/top styling container -->
+    <div class="top">
+        <!-- Center-aligned site title -->
+        <div class="title"><h1>My Blog</h1></div>
+    </div>
+
+    <!-- Iterate through each post in the all_posts list using Jinja2 loop -->
+    {% for post in all_posts %}
+    <!-- Blog post card block element -->
+    <div class="content">
+        <!-- Individual post container card -->
+        <div class="card ">
+            <!-- Post title header -->
+            <h2>{{ post.title }}</h2>
+            <!-- Post subtitle paragraph -->
+            <p>{{ post.subtitle }}</p>
+            <!-- Dynamic read link pointing to post details route using post index -->
+            <a href="{{ url_for('show_post', index=post.id) }}">Read</a>
+        </div>
+
+    </div>
+    <!-- End of Jinja2 loop iteration -->
+    {% endfor %}
+
+</div>
+</body>
+<!-- Fixed position bottom footer block -->
+<footer>
+    <!-- Footer credits text -->
+    <p>Made with ♥️ in London.</p>
+</footer>
+</html>

@@ -1,0 +1,115 @@
+/* Global body styling */
+body{
+ background: #efeff3; /* Subtle cool gray background color */
+ margin: 0; /* Remove default page margin for fullscreen flow */
+ padding-bottom: 80px; /* Leave space at the bottom so fixed footer does not cover page content */
+ font-family: 'Raleway', sans-serif; /* Set custom modern Google Font */
+ -webkit-font-smoothing: antialiased; /* Smooth font edges on macOS/WebKit browsers */
+  color:#212121; /* Soft primary charcoal text color */
+}
+
+/* Outer layout wrapper to contain main elements */
+.wrapper{
+  position: relative; /* Establish relative positioning context */
+  clear:both; /* Clear floats on both sides */
+  margin: 0 auto 75px auto; /* Center layout horizontally and add bottom spacing */
+  width: 100%; /* Fill container width */
+  overflow: hidden; /* Prevent horizontal scrollbars from clipping contents */
+}
+
+/* Header bar container */
+.top{
+  background: #4e89ae; /* Soft blue header theme color */
+  height: 180px; /* Fixed height for top branding area */
+  border-top: 20px solid #43658b; /* Highlight border at the very top of page */
+}
+
+/* Header branding title container positioning */
+.top .title {
+  width: 700px; /* Match inner layout width for title text alignment */
+  margin: 38px auto 0 auto; /* Center top branding title relative to page */
+}
+
+/* Header main text styling */
+.title h1 {
+  font-size:24px; /* Title font size */
+  color:#FFF; /* Solid white text color */
+  font-weight:500; /* Medium-bold weights */
+}
+
+/* Content block positioning */
+.content{
+  margin: -80px auto 100px; /* Pull content cards upwards onto the blue header bar */
+  padding-bottom: 20px; /* Inner bottom padding for spacing */
+}
+
+/* Post display container card */
+.card{
+  position: relative; /* Position relative context for internal styling elements */
+  background: #fff; /* Solid white card background */
+  padding:50px; /* Large internal padding spacing */
+  width: 600px; /* Fixed card width */
+  margin: 20px auto 0 auto; /* Center post card on the page */
+  box-shadow: 0 2px 4px rgba(100,100,100,.1); /* Subtle container card shadow drop */
+}
+
+/* Card main title header styling */
+.card h2 {
+  font-size:21px; /* Title heading font size */
+  font-weight:500; /* Medium-bold header weight */
+}
+
+/* Custom anchor link styling inside cards */
+.card h2 a {
+  color:#CC0000; /* Theme dark-red color for headings */
+  text-decoration:none; /* Clear underline lines */
+}
+
+/* Text paragraph body formatting */
+.card .text {
+  color:#212121; /* Dark charcoal text color */
+  margin-top:20px; /* Distance from preceding element */
+  font-size:15px; /* Body text readable sizing */
+  line-height:22px; /* Line height spacing for readability */
+}
+
+/* Fixed site bottom footer layout */
+footer {
+  position: fixed; /* Lock footer at the viewport frame */
+  left: 0; /* Anchor left screen edge */
+  bottom: 0; /* Lock footer directly at bottom screen edge */
+  width: 100%; /* Stretch completely across screen width */
+  background-color: #43658b; /* Deep blue footer bar color */
+  color: white; /* Footer white text color */
+  text-align: center; /* Center-align copyright information */
+  padding: 10px 0; /* Vertical breathing space padding */
+}
+
+/* Reset margins on paragraph inside footer */
+footer p {
+  margin: 0; /* Avoid paragraph margins pushing footer size */
+}
+
+/* Styling for primary action links inside post card views (e.g. Read buttons) */
+.card a {
+  display: inline-block; /* Behave like block box while flowing inline */
+  margin-top: 15px; /* Spacing above action link */
+  color: #4e89ae; /* Vibrant blue interactive link color */
+  text-decoration: none; /* Strip text underline lines */
+  font-weight: 600; /* Make link text prominent */
+  transition: color 0.2s ease-in-out; /* Smooth hover transition interaction */
+}
+
+/* Hover color state changes on action links */
+.card a:hover {
+  color: #43658b; /* Shift to darker shade of blue on hover state */
+}
+
+/* Navigation button to return to home page */
+.back-link {
+  display: inline-block; /* Flow correctly inside the card block */
+  margin-top: 20px; /* Space from post body content */
+  padding-top: 15px; /* Padding space above button */
+  border-top: 1px solid #efeff3; /* Add thin divider line separating body text from link */
+  width: 100%; /* Match horizontal width */
+}
